@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Connexion au Corps des pourfendeurs.">
+  <title>KIMETSU — Connexion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bebas Neue"', 'sans-serif'],
+            sans: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            carmine: { DEFAULT: '#9B1B2E', deep: '#5C0A18', bright: '#E11D48', glow: '#FF2D55' },
+            night: { 950: '#050508', 900: '#0A0B12', 800: '#12141F' },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="film-grain relative min-h-full overflow-x-hidden bg-night-950 font-sans text-white antialiased">
+
+  <div class="pointer-events-none fixed inset-0 -z-10" aria-hidden="true">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_100%_80%_at_50%_0%,#1a0a12_0%,#050508_50%,#050508_100%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_80%,rgba(155,27,46,0.25)_0%,transparent_55%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_40%,rgba(0,0,0,0.75)_100%)]"></div>
+  </div>
+
+  <header class="fixed inset-x-0 top-0 z-40">
+    <nav class="glass mx-auto mt-3 flex w-[min(1120px,94%)] items-center justify-between gap-4 rounded-2xl px-4 py-3 md:mt-5 md:px-6" aria-label="Navigation principale">
+      <a href="acceuil.html" class="flex shrink-0 items-center gap-3 text-white transition hover:opacity-90">
+        <img src="../image/Demon_Slayer___Season_3___Title-removebg-preview.png" alt="Logo de Demon Slayer" class="h-10 w-auto md:h-12">
+        <span class="leading-tight font-semibold">Tanjiro<small class="block text-xs font-normal text-white/70">Demon Slayer</small></span>
+      </a>
+      <ul class="hidden items-center gap-8 text-sm font-medium tracking-wide text-gray-300 md:flex">
+        <li><a href="acceuil.html" class="transition hover:text-carmine-bright">Accueil</a></li>
+        <li><a href="apropos.html" class="transition hover:text-carmine-bright">Histoire</a></li>
+        <li><a href="projets.html" class="transition hover:text-carmine-bright">Souffles</a></li>
+        <li><a href="connection.html" class="text-white transition hover:text-carmine-bright" aria-current="page">Connexion</a></li>
+      </ul>
+      <div class="flex items-center gap-2">
+        <button type="button" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-gray-300 transition hover:border-carmine-bright/60 hover:bg-carmine/20 hover:text-white" aria-label="Recherche">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg>
+        </button>
+        <a href="connection.html" class="flex h-10 w-10 items-center justify-center rounded-full border border-carmine-bright/50 bg-carmine/20 text-white transition hover:border-carmine-bright" aria-label="Profil" aria-current="page">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 7.5a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.5 19.5a7.5 7.5 0 0 1 15 0"/></svg>
+        </a>
+        <details class="relative md:hidden">
+          <summary class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-white/10 text-gray-300" aria-label="Menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </summary>
+          <ul class="glass absolute right-0 mt-2 w-44 space-y-1 rounded-xl p-3 text-sm text-gray-200">
+            <li><a class="block rounded-lg px-3 py-2 hover:bg-white/5" href="acceuil.html">Accueil</a></li>
+            <li><a class="block rounded-lg px-3 py-2 hover:bg-white/5" href="apropos.html">Histoire</a></li>
+            <li><a class="block rounded-lg px-3 py-2 hover:bg-white/5" href="projets.html">Souffles</a></li>
+            <li><a class="block rounded-lg px-3 py-2 hover:bg-white/5" href="connection.html">Connexion</a></li>
+          </ul>
+        </details>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative z-10 flex min-h-screen items-center justify-center px-5 pb-16 pt-32 md:px-8">
+    <div class="grid w-full max-w-5xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
+
+      <!-- Intro -->
+      <div>
+        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-carmine-bright">Profil · Corps des pourfendeurs</p>
+        <h1 class="hero-title font-display text-[clamp(3rem,10vw,6rem)] leading-[0.9] text-white">CONNEXION</h1>
+        <p class="mt-5 max-w-md text-base leading-relaxed text-gray-300">
+          Entrez dans le rang. Accédez à votre fiche de pourfendeur, suivez les souffles et restez en contact avec le QG.
+        </p>
+        <ul class="mt-8 space-y-3 text-sm text-gray-400">
+          <li class="flex items-center gap-3"><span class="h-1.5 w-1.5 rounded-full bg-carmine-bright"></span> Accès aux rapports de mission</li>
+          <li class="flex items-center gap-3"><span class="h-1.5 w-1.5 rounded-full bg-carmine-bright"></span> Suivi des techniques de respiration</li>
+          <li class="flex items-center gap-3"><span class="h-1.5 w-1.5 rounded-full bg-carmine-bright"></span> Messages du QG</li>
+        </ul>
+      </div>
+
+      <!-- Formulaire glass -->
+      <form class="glass rounded-2xl p-6 md:p-8" action="#" method="post" onsubmit="event.preventDefault();">
+        <h2 class="font-display text-3xl tracking-wide text-white">Se connecter</h2>
+        <p class="mt-1 text-sm text-gray-400">Identifiants du Corps des pourfendeurs</p>
+
+        <label class="mt-6 block text-xs font-semibold uppercase tracking-[0.2em] text-gray-400" for="email">E-mail</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          required
+          autocomplete="email"
+          placeholder="pourfendeur@kimetsu.jp"
+          class="mt-2 w-full rounded-xl border border-white/10 bg-night-950/60 px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-carmine-bright/60 focus:ring-2 focus:ring-carmine-bright/20"
+        >
+
+        <label class="mt-5 block text-xs font-semibold uppercase tracking-[0.2em] text-gray-400" for="password">Mot de passe</label>
+        <input
+          id="password"
+          name="password"
+          type="password"
+          required
+          autocomplete="current-password"
+          placeholder="••••••••"
+          class="mt-2 w-full rounded-xl border border-white/10 bg-night-950/60 px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-carmine-bright/60 focus:ring-2 focus:ring-carmine-bright/20"
+        >
+
+        <div class="mt-4 flex items-center justify-between text-sm">
+          <label class="flex items-center gap-2 text-gray-400">
+            <input type="checkbox" class="rounded border-white/20 bg-night-950 text-carmine-bright focus:ring-carmine-bright/40">
+            Rester connecté
+          </label>
+          <a href="#" class="text-carmine-bright transition hover:text-rose-400">Oublié ?</a>
+        </div>
+
+        <button type="submit" class="btn-asymmetric mt-7 w-full bg-carmine-bright py-3.5 text-sm font-semibold uppercase tracking-wider text-white shadow-[0_0_28px_rgba(225,29,72,0.3)] transition hover:scale-[1.01] hover:bg-rose-500">
+          Entrer
+        </button>
+
+        <p class="mt-6 text-center text-sm text-gray-500">
+          Pas encore inscrit ?
+          <a href="acceuil.html" class="text-carmine-bright transition hover:text-white">Retour à l’accueil</a>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="relative z-10 border-t border-white/5 bg-night-900/60 py-10 text-center">
+    <p class="font-display text-2xl tracking-widest text-gray-400">KIMETSU</p>
+    <p class="mt-2 text-sm text-gray-500">Connexion au Corps des pourfendeurs.</p>
+  </footer>
+  <script src="../js/music.js"></script>
+</body>
+</html>

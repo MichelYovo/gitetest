@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tanjiro Kamado, pourfendeur de démons. Son histoire et ses souffles.">
+  <title>KIMETSU — Accueil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bebas Neue"', 'sans-serif'],
+            sans: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            carmine: { DEFAULT: '#9B1B2E', deep: '#5C0A18', bright: '#E11D48', glow: '#FF2D55' },
+            night: { 950: '#050508', 900: '#0A0B12', 800: '#12141F' },
+          },
+          animation: {
+            'fade-up': 'fadeUp 1s ease-out forwards',
+            'fade-in': 'fadeIn 1.2s ease-out forwards',
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-bar': 'pulseBar 2.4s ease-in-out infinite',
+            'glow-pulse': 'glowPulse 3s ease-in-out infinite',
+          },
+          keyframes: {
+            fadeUp: { '0%': { opacity: '0', transform: 'translateY(28px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+            fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+            float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-12px)' } },
+            pulseBar: { '0%, 100%': { opacity: '0.4', transform: 'scaleX(1)' }, '50%': { opacity: '1', transform: 'scaleX(1.05)' } },
+            glowPulse: { '0%, 100%': { opacity: '0.35' }, '50%': { opacity: '0.65' } },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .delay-1 { animation-delay: 0.15s; }
+    .delay-2 { animation-delay: 0.35s; }
+    .delay-3 { animation-delay: 0.55s; }
+    .delay-4 { animation-delay: 0.75s; }
+    .anim-ready { opacity: 0; }
+  </style>
+</head>
+
+<body class="film-grain relative min-h-full overflow-x-hidden bg-night-950 font-sans text-white antialiased">
+
+  <div class="pointer-events-none fixed inset-0 -z-10" aria-hidden="true">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_100%_80%_at_20%_0%,#1a0a12_0%,#050508_45%,#050508_100%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_85%_40%,rgba(155,27,46,0.38)_0%,transparent_55%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_50%_40%_at_10%_90%,rgba(15,23,60,0.5)_0%,transparent_50%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_40%,rgba(0,0,0,0.75)_100%)]"></div>
+  </div>
+
+  <header class="fixed inset-x-0 top-0 z-40">
+    <nav class="glass mx-auto mt-3 flex w-[min(1120px,94%)] items-center justify-between gap-4 rounded-2xl px-4 py-3 md:mt-5 md:px-6" aria-label="Navigation principale">
+      <a href="acceuil.html" class="flex shrink-0 items-center gap-3 text-white transition hover:opacity-90">
+        <img src="../image/Demon_Slayer___Season_3___Title-removebg-preview.png" alt="Logo de Demon Slayer" class="h-10 w-auto md:h-12">
+        <span class="leading-tight font-semibold">Tanjiro<small class="block text-xs font-normal text-white/70">Demon Slayer</small></span>
+      </a>
+      <ul class="hidden items-center gap-8 text-sm font-medium tracking-wide text-gray-300 md:flex">
+        <li><a href="acceuil.html" class="text-white transition hover:text-carmine-bright" aria-current="page">Accueil</a></li>
+        <li><a href="apropos.html" class="transition hover:text-carmine-bright">Histoire</a></li>
+        <li><a href="projets.html" class="transition hover:text-carmine-bright">Souffles</a></li>
+        <li><a href="connection.html" class="transition hover:text-carmine-bright">Connexion</a></li>
+      </ul>
+      <div class="flex items-center gap-2">
+        <button type="button" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-gray-300 transition hover:border-carmine-bright/60 hover:bg-carmine/20 hover:text-white" aria-label="Recherche">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg>
+        </button>
+        <a href="connection.html" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-gray-300 transition hover:border-carmine-bright/60 hover:bg-carmine/20 hover:text-white" aria-label="Profil">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 7.5a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.5 19.5a7.5 7.5 0 0 1 15 0"/></svg>
+        </a>
+        <details class="relative md:hidden">
+          <summary class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-white/10 text-gray-300" aria-label="Menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </summary>
+          <ul class="glass absolute right-0 mt-2 w-44 space-y-1 rounded-xl p-3 text-sm text-gray-200">
+            <li><a class="block rounded-lg px-3 py-2 hover:bg-white/5" href="acceuil.html">Accueil</a></li>
+            <li><a class="block rounded-lg px-3 py-2 hover:bg-white/5" href="apropos.html">Histoire</a></li>
+            <li><a class="block rounded-lg px-3 py-2 hover:bg-white/5" href="projets.html">Souffles</a></li>
+            <li><a class="block rounded-lg px-3 py-2 hover:bg-white/5" href="connection.html">Connexion</a></li>
+          </ul>
+        </details>
+      </div>
+    </nav>
+  </header>
+
+  <aside class="anim-ready delay-4 fixed left-3 top-1/2 z-30 hidden -translate-y-1/2 animate-fade-in flex-col items-center gap-5 lg:flex xl:left-6" aria-label="Réseaux sociaux">
+    <span class="mb-1 h-10 w-px bg-gradient-to-b from-transparent via-carmine-bright/70 to-transparent"></span>
+    <a href="#" class="text-gray-400 transition hover:scale-110 hover:text-carmine-bright" aria-label="X / Twitter"><svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.227-8.922L1.61 2.25H8.08l4.253 5.622L18.244 2.25Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg></a>
+    <a href="#" class="text-gray-400 transition hover:scale-110 hover:text-carmine-bright" aria-label="Instagram"><svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069ZM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0Zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881Z"/></svg></a>
+    <a href="https://www.youtube.com/watch?v=qfnrOBeXwv4" class="text-gray-400 transition hover:scale-110 hover:text-carmine-bright" aria-label="Vidéo sur Tanjiro" target="_blank" rel="noopener noreferrer"><svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg></a>
+    <span class="mt-1 h-10 w-px bg-gradient-to-b from-transparent via-carmine-bright/70 to-transparent"></span>
+  </aside>
+
+  <main class="relative min-h-screen pt-24 md:pt-28">
+    <section class="relative mx-auto grid min-h-[calc(100vh-7rem)] w-full max-w-7xl items-center gap-4 px-5 pb-24 pt-6 md:grid-cols-[minmax(260px,1fr)_minmax(240px,0.85fr)] md:gap-2 md:px-8 md:pb-16 lg:px-10">
+      <div class="character-glow pointer-events-none absolute inset-0 animate-glow-pulse" aria-hidden="true"></div>
+
+      <!-- Texte à gauche -->
+      <div class="relative z-20 order-2 max-w-2xl md:order-1">
+        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-carmine-bright md:text-sm">Saison · Château de l’Infini</p>
+        <h1 class="hero-title font-display text-[clamp(3.5rem,11vw,7.5rem)] leading-[0.9] text-white">
+          TANJIRO
+          <span class="block text-transparent [-webkit-text-stroke:1.5px_rgba(255,255,255,0.55)] md:[-webkit-text-stroke:2px_rgba(255,255,255,0.45)]">KAMADO</span>
+        </h1>
+        <p class="mt-5 max-w-md text-base leading-relaxed text-gray-300 md:mt-6 md:text-lg">
+          Pourfendeur de démons. Frère déterminé. Une lame, deux souffles — et la promesse de rendre sa sœur à l’humanité.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-3 md:mt-10 md:gap-4">
+          <a href="apropos.html" class="btn-asymmetric group inline-flex items-center gap-2 bg-carmine-bright px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-white shadow-[0_0_32px_rgba(225,29,72,0.35)] transition duration-300 hover:scale-[1.03] hover:bg-rose-500 hover:shadow-[0_0_48px_rgba(225,29,72,0.55)]">
+            Voir l’histoire
+            <svg class="h-4 w-4 transition group-hover:translate-x-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.3 2.84A1.5 1.5 0 0 0 4 4.11v11.78a1.5 1.5 0 0 0 2.3 1.27l9.34-5.89a1.5 1.5 0 0 0 0-2.54L6.3 2.84Z"/></svg>
+          </a>
+          <a href="projets.html" class="btn-ghost-asym inline-flex items-center gap-2 border border-carmine-bright/80 bg-transparent px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-carmine-bright transition duration-300 hover:border-white hover:bg-carmine-bright/10 hover:text-white">Ses souffles</a>
+        </div>
+        <ul class="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-xs uppercase tracking-[0.2em] text-gray-500 md:text-[0.7rem]">
+          <li><a class="transition hover:text-white" href="https://www.youtube.com/watch?v=AmkkHXYM7eQ" target="_blank" rel="noopener noreferrer">Souffle de l’Eau</a></li>
+          <li class="hidden text-carmine/60 sm:inline" aria-hidden="true">·</li>
+          <li><a class="transition hover:text-white" href="https://www.youtube.com/watch?v=fBnUrkmr6Ok" target="_blank" rel="noopener noreferrer">Souffle du Soleil</a></li>
+          <li class="hidden text-carmine/60 sm:inline" aria-hidden="true">·</li>
+          <li><a class="transition hover:text-white" href="https://www.youtube.com/watch?v=yjkZeLW4AP8" target="_blank" rel="noopener noreferrer">Son histoire</a></li>
+        </ul>
+      </div>
+
+      <!-- Personnage à droite, colonne dédiée (comme avant) -->
+      <div class="relative z-10 order-1 flex items-end justify-center md:order-2 md:h-[min(72vh,520px)] md:self-center">
+        <img
+          src="../image/tanjiro-cut.png"
+          alt="Tanjiro Kamado, sabre levé"
+          class="h-[min(52vh,420px)] w-auto max-w-full object-contain object-bottom drop-shadow-[0_30px_60px_rgba(0,0,0,0.75)] md:h-full md:max-h-[520px]"
+        >
+      </div>
+
+      <div class="absolute bottom-8 left-1/2 z-30 flex -translate-x-1/2 items-center gap-2 md:bottom-6" role="tablist" aria-label="Diapositives">
+        <button type="button" class="h-1 w-10 animate-pulse-bar rounded-full bg-carmine-bright" aria-current="true" aria-label="Diapositive 1"></button>
+        <button type="button" class="h-1 w-5 rounded-full bg-white/25 transition hover:bg-white/50" aria-label="Diapositive 2"></button>
+        <button type="button" class="h-1 w-5 rounded-full bg-white/25 transition hover:bg-white/50" aria-label="Diapositive 3"></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 border-t border-white/5 bg-night-900/60 py-10 text-center text-sm text-gray-500">
+    <p class="font-display text-2xl tracking-widest text-gray-400">KIMETSU</p>
+    <p class="mt-2">Des vidéos qui parlent de Tanjiro.</p>
+    <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+      <a class="rounded-full border border-white/15 px-4 py-2 text-white transition hover:border-carmine-bright hover:text-carmine-bright" href="https://www.youtube.com/watch?v=yjkZeLW4AP8" target="_blank" rel="noopener noreferrer">Son histoire</a>
+      <a class="rounded-full border border-white/15 px-4 py-2 text-white transition hover:border-carmine-bright hover:text-carmine-bright" href="https://www.youtube.com/watch?v=AmkkHXYM7eQ" target="_blank" rel="noopener noreferrer">L’Eau</a>
+      <a class="rounded-full border border-white/15 px-4 py-2 text-white transition hover:border-carmine-bright hover:text-carmine-bright" href="https://www.youtube.com/watch?v=fBnUrkmr6Ok" target="_blank" rel="noopener noreferrer">Le Soleil</a>
+    </div>
+  </footer>
+
+  <script src="../js/music.js"></script>
+</body>
+</html>
